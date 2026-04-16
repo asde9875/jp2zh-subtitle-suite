@@ -1,0 +1,2 @@
+[console_scripts]
+jp2zhsubs = app.cli:main

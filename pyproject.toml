@@ -1,0 +1,25 @@
+[project]
+name = "jp2zh-subtitle-suite"
+version = "0.2.0"
+description = "Japanese video to Chinese subtitle pipeline with WhisperX, ElevenLabs, and optional fine-tuned Whisper backends"
+requires-python = ">=3.9,<3.14"
+dependencies = [
+  "whisperx==3.8.5; python_version >= '3.10'",
+  "whisperx==3.7.5; python_version < '3.10'",
+  "transformers>=4.48.0",
+  "sentencepiece>=0.2.0",
+  "python-dotenv>=1.0.1",
+  "requests>=2.32.0",
+  "httpx>=0.27.0",
+  "tqdm>=4.66.0",
+]
+
+[project.scripts]
+jp2zhsubs = "app.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]

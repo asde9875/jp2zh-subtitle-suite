@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+cache/
+output/
+input/*.wav
+input/*.mp4
+input/*.mkv
+input/*.mov
+input/*.avi
+input/*.webm
+.DS_Store
